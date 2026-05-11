@@ -1,0 +1,58 @@
+1) Open-Meteo current weather for Shanghai
+{
+  "latitude": 31.247803,
+  "longitude": 121.5,
+  "current": {
+    "time": "2026-05-11T10:45",
+    "interval": 900,
+    "temperature_2m": 29.1,
+    "wind_speed_10m": 4.0
+  }
+}
+
+2) CoinGecko BTC/ETH USD spot prices
+{
+  "bitcoin": {
+    "usd": 81218
+  },
+  "ethereum": {
+    "usd": 2345.53
+  }
+}
+
+3) Hacker News top story ids and sample item
+[
+  48086190,
+  48085821,
+  48089091,
+  48086082,
+  48090029
+]
+{
+  "id": 8863,
+  "by": "dhouston",
+  "title": "My YC app: Dropbox - Throw away your USB drive",
+  "score": 104,
+  "type": "story",
+  "url": "http://www.getdropbox.com/u/2/screencast.html"
+}
+
+4) Nominatim geocode for Shanghai Tower
+{
+  "display_name": "上海中心大厦, 501, 银城中路, 陆家嘴, 陆家嘴街道, 浦东新区, 上海市, 200010, 中国",
+  "lat": "31.2356449",
+  "lon": "121.5012495",
+  "type": "attraction",
+  "importance": 0.5095635668654198
+}
+
+5) Frankfurter USD FX rates
+{
+  "base": "USD",
+  "date": "2026-05-08",
+  "rates": {
+    "CNY": 6.8012,
+    "EUR": 0.85027,
+    "JPY": 156.76
+  }
+}

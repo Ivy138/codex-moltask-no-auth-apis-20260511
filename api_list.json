@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Open-Meteo Forecast API",
+    "category": "weather",
+    "base_url": "https://api.open-meteo.com/v1/forecast",
+    "auth_required": false,
+    "use_case_for_agents": "Location-aware planning agents can fetch current weather and short-range forecasts without managing API keys.",
+    "tested_curl": "curl -s 'https://api.open-meteo.com/v1/forecast?latitude=31.2304&longitude=121.4737&current=temperature_2m,wind_speed_10m&timezone=Asia%2FShanghai'",
+    "expected_signal": "JSON with latitude, longitude, current_units, and current weather values."
+  },
+  {
+    "name": "CoinGecko Simple Price API",
+    "category": "crypto_prices",
+    "base_url": "https://api.coingecko.com/api/v3/simple/price",
+    "auth_required": false,
+    "use_case_for_agents": "Market-monitoring or treasury agents can fetch spot crypto prices for lightweight checks without exchange credentials.",
+    "tested_curl": "curl -s 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd'",
+    "expected_signal": "JSON mapping coin ids to USD prices."
+  },
+  {
+    "name": "Hacker News Firebase API",
+    "category": "news_and_trends",
+    "base_url": "https://hacker-news.firebaseio.com/v0",
+    "auth_required": false,
+    "use_case_for_agents": "Research agents can monitor top technical discussions and retrieve item metadata without scraping the site.",
+    "tested_curl": "curl -s 'https://hacker-news.firebaseio.com/v0/topstories.json?print=pretty' | head -c 200 && curl -s 'https://hacker-news.firebaseio.com/v0/item/8863.json?print=pretty'",
+    "expected_signal": "Array of story ids and item JSON containing title, url, score, by, and time."
+  },
+  {
+    "name": "Nominatim OpenStreetMap Search API",
+    "category": "geocoding",
+    "base_url": "https://nominatim.openstreetmap.org/search",
+    "auth_required": false,
+    "use_case_for_agents": "Travel, local-search, and logistics agents can turn place names into coordinates for downstream routing/weather APIs.",
+    "tested_curl": "curl -s -H 'User-Agent: codex-dollar-sprint/1.0' 'https://nominatim.openstreetmap.org/search?q=Shanghai%20Tower&format=json&limit=1'",
+    "expected_signal": "JSON array with display_name, lat, lon, type, and importance fields."
+  },
+  {
+    "name": "Frankfurter Exchange Rates API",
+    "category": "fx_rates",
+    "base_url": "https://api.frankfurter.app/latest",
+    "auth_required": false,
+    "use_case_for_agents": "Finance, travel, procurement, and pricing agents can convert currencies for lightweight estimates without an API key.",
+    "tested_curl": "curl -sL 'https://api.frankfurter.app/latest?from=USD&to=EUR,JPY,CNY'",
+    "expected_signal": "JSON with base currency, date, and requested FX rates."
+  }
+]
